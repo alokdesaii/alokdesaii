@@ -11,9 +11,8 @@ I'm a seasoned UI/UX Designer with over a decade of experience transforming comp
 - **Product Design** — End-to-end UX/UI for web & mobile applications
 - **Data Dashboards** — Complex, information-dense interfaces made simple
 - **Design Systems** — Scalable, consistent component libraries
-- **Branding & Identity** — Brand strategy, visual identity, and rebranding
 - **SaaS Products** — Large-scale product design & design team leadership
-- **Graphic & Print Design** — Social media creatives, campaigns, and outdoor print
+  
 
 ---
 
